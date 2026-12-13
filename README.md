@@ -1,7 +1,7 @@
 # Programming-Assignment-1
-assignment1 java
-Name: Panodbhorn Kongsanguansuk
-Student ID: 690755904
+## Panodbhorn Kongsanguansuk
+## 690755904
+## "I wrote this code myself and did not use generative AI to produce any part of it."
 
 How to compile
 --------------
